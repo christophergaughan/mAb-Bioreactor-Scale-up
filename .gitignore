@@ -1,0 +1,50 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Local Python / Conda environments (keep environment.yml and lockfiles)
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Packaging output
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter checkpoints (keep the actual notebooks)
+.ipynb_checkpoints/
+
+# Local credentials (an example without real secrets may be tracked)
+.env
+.env.*
+!.env.example
+
+# Private process inputs and generated results
+# Keep authorized, reproducible example data elsewhere in the repository.
+/data/private/
+/results/
+
+# Local IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Operating-system files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
