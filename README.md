@@ -11,7 +11,7 @@ computed in the notebook and every assumption stated.
 
 ## Why this exists
 
-Most scale-up guidance is folklore: hold the tip speed under 1.5 m s⁻¹, shake the flasks
+Most scale-up guidance is *folklore*: hold the tip speed under 1.5 m s⁻¹, shake the flasks
 gently, keep the cells away from the impeller. This repository tests that folklore
 numerically. Three of the results contradict it.
 
@@ -124,7 +124,7 @@ Carbon dioxide       pCO₂ = gas-side (flow-limited) + liquid-film term
 
 ## Scope and limitations
 
-Stated plainly, because a polished analysis invites more trust than it has earned:
+Stated plainly, because a polished analysis is not warranted:
 
 - **Geometry defaults are generic.** `Po = 1.3`, `D/T = 0.38`, `H/T = 1.5`. Set these to
   your actual vessel — an elephant-ear impeller runs nearer `Po ≈ 0.3–0.8`.
