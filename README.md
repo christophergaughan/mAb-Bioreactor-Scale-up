@@ -34,8 +34,8 @@ a cell feels the turbulence at all.
 impossible in the strict sense; the engineering question is only what you sacrifice.
 
 The real constraint turns out not to be mechanical at all. It is a **mass-transfer
-scissors**: oxygen supply scales with partial pressure (fix it by enriching), while carbon
-dioxide removal scales with carrier-gas *moles* (fix it only with flow). Enrich to solve
+scissors**: oxygen supply scales with partial pressure (fix it by enriching), **while carbon
+dioxide removal scales with carrier-gas** *moles* (fix it only with flow). Enrich to solve
 oxygen and you starve CO₂ stripping. The window between them — roughly 0.02–0.05 vvm on
 oxygen-enriched gas — is what the design has to hit.
 
