@@ -12,8 +12,8 @@ computed in the notebook and every assumption stated.
 ## Why this exists
 
 Most scale-up guidance is *folklore*: hold the tip speed under 1.5 m s⁻¹, shake the flasks
-gently, keep the cells away from the impeller. <u>This repository tests that folklore
-numerically</u>. Three of the results contradict it.
+gently, keep the cells away from the impeller. <ins>This repository tests that folklore
+numerically</ins>. Three of the results contradict it.
 
 **1. A gently shaken flask is harsher than the production tank.**
 Computed with the Büchs orbital-shaker correlation, 600 mL in a 2 L flask at 110 rpm runs
